@@ -1,0 +1,12 @@
+services:
+  thresh:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      THRESH_MODE: demo
+      THRESH_OFFICE_CIDRS: ${THRESH_OFFICE_CIDRS:-127.0.0.0/8,::1/128,172.16.0.0/12}
+    volumes:
+      - thresh_data:/app/data
+volumes:
+  thresh_data:
