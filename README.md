@@ -101,13 +101,13 @@ Open http://127.0.0.1:8000. The Docker network allowlist is for local demo only;
 - Seven-channel common interaction model with synthetic events.
 - Simulated Relay actions (no real messages or calls).
 - Export denial and SHA-256 audit chaining with integrity verification.
-- Read-only pipeline and unified inbox.
+- Editable admissions pipeline and unified inbox.
 
 ## Not yet implemented
 - Real channel providers, actual voice calls, video meetings, webhooks or queues.
 - Production device attestation/mTLS, CSRF tokens, MFA, session revocation admin, rate limits, provider consent workflows.
 - PostgreSQL, production deployment, retention/deletion, legal compliance certification.
-- Lead creation/allocation, pipeline mutations, AI Lens, dashboards beyond simple visible counts.
+- Production-grade AI models and advanced enterprise analytics.
 
 ## Tests
 ```bash
