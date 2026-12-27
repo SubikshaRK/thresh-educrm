@@ -1,3 +1,74 @@
+
+# THRESH — Every connection has a boundary.
+
+**Security-first admissions CRM | Built for Indian higher education**
+
+Admissions counsellors should not need unrestricted access
+to student contact data to do their jobs.
+
+THRESH replaces fragmented admissions workflows with one
+controlled institutional workspace.
+
+## The problem we solve
+
+- Student contact information moves outside institutional systems.
+- Communication histories are fragmented.
+- Lead allocation creates uneven counsellor workloads.
+- Institutions lack unified operational visibility.
+
+## Our solution
+
+| Module | Purpose |
+|---|---|
+| BOUNDARY | Controlled access and contact protection |
+| FLOW | Admissions pipeline and lead allocation |
+| THREAD | Unified student interaction history |
+| RELAY | Simulated institutional communication gateway |
+| LENS | Rules-based lead intelligence |
+| TRACE | Accountability and audit architecture |
+
+## What we demonstrated
+
+- Authenticated counsellor workspace.
+- Student-specific masked contact display.
+- Synthetic lead creation and duplicate rejection.
+- Workload-based allocation result.
+- Persistent admissions-stage changes.
+- Unified student timeline.
+- Simulated outbound WhatsApp interaction.
+
+## Seven-channel architecture
+
+Calls, WhatsApp, SMS, email, web chat, video and walk-ins
+are represented through a shared interaction model.
+Live provider integrations are not part of this prototype.
+
+## Security-first architecture
+
+THRESH is designed around office-network restrictions,
+registered device credentials, role-based record access,
+encrypted contacts, masked responses, export denial and
+auditable operations.
+
+Production deployment requires managed-device attestation,
+enterprise identity, externally anchored audit integrity
+and independent security validation.
+
+## Affordable deployment
+
+Illustrative shared infrastructure estimate:
+
+**INR 150 per counsellor per month for 20 counsellors.**
+
+Excludes real communication charges, taxes and enterprise
+identity licensing. See COST.md for assumptions.
+
+## Core principle
+
+**One pipeline. One timeline. One institutional boundary.**
+
+---
+
 # THRESH.
 Every connection has a boundary.
 
