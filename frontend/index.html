@@ -2,7 +2,75 @@
 :root{--bg:#151719;--panel:#1c1f22;--line:#32363a;--muted:#92979d;--text:#f5f2ed;--orange:#ef7048;--green:#77c9a0}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px -apple-system,BlinkMacSystemFont,Inter,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible{outline:2px solid var(--orange)}.login{min-height:100vh;display:grid;place-items:center}.loginbox{width:min(420px,92vw);padding:38px;border:1px solid var(--line);background:var(--panel);border-radius:16px}.logo{font-size:28px;font-weight:750;letter-spacing:-2px}.dot,.accent{color:var(--orange)}.sub,.muted{color:var(--muted);font-size:12px}.login h1{font-size:22px;margin-top:42px}.field{display:grid;gap:7px;margin:16px 0}.field input,.field select,textarea{background:#131517;border:1px solid var(--line);color:var(--text);padding:12px;border-radius:8px;width:100%}.primary{background:var(--orange);color:#171719;border:0;border-radius:8px;padding:12px;font-weight:650}.login .primary{width:100%;margin-top:12px}.shell{display:grid;grid-template-columns:230px 1fr;min-height:100vh}.sidebar{border-right:1px solid var(--line);padding:25px 16px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column}.sidebar .logo{padding:0 10px;margin-bottom:35px}.nav{border:0;background:none;text-align:left;padding:12px;border-radius:7px;color:var(--muted);width:100%;margin:3px 0}.nav.active{background:#2a2421;color:var(--orange)}.nav:hover{background:var(--panel)}.bottom{margin-top:auto}.main{min-width:0}.top{padding:22px 28px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.content{padding:28px;max-width:1500px}.eyebrow{color:var(--orange);font:11px monospace;letter-spacing:1px}.content h1{font-size:32px;letter-spacing:-1.5px;margin:8px 0 24px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:20px;min-width:0}.card h3{margin:0 0 12px;font-size:15px}.metric{font-size:34px;font-weight:650;margin:14px 0}.list{display:grid;gap:8px}.lead{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#1a1d20;border:1px solid var(--line);border-radius:8px;padding:14px;text-align:left;width:100%}.lead:hover{border-color:var(--orange)}.tag{font:11px monospace;color:var(--muted)}.workspace{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(300px,1.5fr) minmax(220px,.8fr);gap:14px}.event{border-left:2px solid var(--line);padding:4px 12px 15px;margin:12px 0}.event strong{text-transform:uppercase;font-size:10px;letter-spacing:1px;color:var(--orange)}.event p{margin:6px 0}.actions{display:grid;gap:8px;margin:15px 0}.actions button,.secondary{border:1px solid var(--line);background:transparent;padding:10px;border-radius:7px;text-align:left}.actions button:hover,.secondary:hover{border-color:var(--orange)}.timeline{max-height:480px;overflow:auto}.notice{padding:12px;background:#29231f;color:#f5a68d;border-radius:8px;margin:12px 0}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:12px}td,th{padding:12px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted)}.good{color:var(--green)}.bad{color:var(--orange)}.hidden{display:none!important}@media(max-width:850px){.shell{grid-template-columns:1fr}.sidebar{position:static;height:auto;display:block}.sidebar .logo{margin:0}.sidebar nav{display:flex;overflow:auto}.bottom{display:none}.workspace,.grid{grid-template-columns:1fr}.content{padding:16px}.top{padding:16px}}
 
 :root{--panel:#1b1e20;--line:#2b2f32}body{letter-spacing:-.12px}.shell{grid-template-columns:238px 1fr}.sidebar{padding:30px 18px;background:#17191b}.logo{font-size:32px}.nav{padding:12px 14px;font-size:13px}.top{height:76px;padding:20px 36px}.content{padding:34px 36px}.content h1{font-size:39px;letter-spacing:-2px}.card{padding:24px;border-radius:12px}.card:hover{border-color:#3b3e40}.metric{font-size:38px;letter-spacing:-1.5px}.grid{gap:18px}.workspace{gap:18px}.lead{transition:.15s}.lead:hover{transform:translateY(-1px)}.primary:hover{filter:brightness(1.12)}.board{display:grid;grid-template-columns:repeat(7,minmax(170px,1fr));gap:12px;overflow:auto;padding-bottom:20px}.board .card{padding:15px}.board .metric{font-size:23px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:15px}.pill{display:inline-block;padding:5px 8px;border:1px solid var(--line);border-radius:20px;font-size:11px}.modal{position:fixed;inset:0;background:#0009;display:grid;place-items:center;z-index:10}.modal .card{width:min(460px,92vw)}.bar{height:8px;background:#303438;border-radius:8px;overflow:hidden}.bar span{display:block;height:100%;background:var(--orange)}.nav small{float:right;font-size:10px;opacity:.55}.notice{border:1px solid #4b382e}.loginbox{box-shadow:0 30px 90px #0005}.event{border-left-color:#444}.event:hover{border-left-color:var(--orange)}.secondary:hover{color:var(--orange)}.section-head h1{margin-bottom:24px}@media(max-width:850px){.shell{grid-template-columns:1fr}.content{padding:20px}.board{grid-template-columns:repeat(7,200px)}.top{padding:15px;height:auto}.nav small{display:none}}
-</style></head><body>
+</style>
+<style id="THRESH_V11_POLISH">
+
+.thresh-pipeline-polished {
+    display: flex !important;
+    grid-template-columns: none !important;
+    overflow-x: auto !important;
+    gap: 14px !important;
+    padding: 12px 4px 22px !important;
+    align-items: flex-start !important;
+    scrollbar-width: thin;
+}
+
+.thresh-pipeline-polished > * {
+    flex: 0 0 235px !important;
+    min-width: 235px !important;
+    max-width: 235px !important;
+    box-sizing: border-box;
+}
+
+.thresh-pipeline-polished select {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    font-size: 12px !important;
+}
+
+.thresh-pipeline-polished button {
+    max-width: 100%;
+}
+
+.thresh-protected-note {
+    border: 1px solid #ef704855;
+    border-left: 3px solid #ef7048;
+    background: #ef704810;
+    color: inherit;
+    padding: 14px;
+    margin: 14px 0;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.thresh-protected-note strong {
+    display: block;
+    color: #ef7048;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.thresh-demo-note {
+    border: 1px solid #ef704844;
+    background: #ef704810;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    margin: 10px 0;
+    line-height: 1.5;
+    color: inherit;
+}
+
+[aria-selected="true"],
+[aria-current="true"] {
+    outline: 1px solid #ef7048 !important;
+    outline-offset: -1px;
+}
+
+</style>
+</head><body>
 <section id="login" class="login"><div class="loginbox"><div class="logo">THRESH<span class="dot">.</span></div><p class="sub">EVERY CONNECTION HAS A BOUNDARY.</p><h1>Enter the workspace.</h1><p class="muted">Synthetic demonstration environment</p><form id="loginForm"><label class="field">Demo identity<select id="user"><option value="1">Mira Sen — Counsellor</option><option value="2">Arjun Rao — Team lead</option><option value="3">Nila Das — Manager</option><option value="4">Dev Shah — Security</option></select></label><label class="field">Password<input id="pass" type="password" value="thresh-demo" required></label><label class="field">Demo device key<input id="device" value="demo-office-device" required></label><button class="primary">Enter THRESH →</button><p id="loginError" class="bad" role="alert"></p></form></div></section>
 <div id="app" class="shell hidden"><aside class="sidebar"><div class="logo">THRESH<span class="dot">.</span></div><p class="tag">WORKSPACE</p><nav><button class="nav active" data-page="overview">Overview</button><button class="nav" data-page="inbox">Thread / Inbox</button><button class="nav" data-page="pipeline">Flow / Pipeline</button><button class="nav" data-page="lens">Lens / Intelligence</button><button class="nav" data-page="pulse">Pulse / Analytics</button><button class="nav" data-page="security">Trace / Security</button></nav><div class="bottom"><p id="role" class="tag"></p><button id="logout" class="nav">Sign out</button></div></aside><main class="main"><header class="top"><span class="muted">Admissions / Workspace</span><span class="good">● Protected demo session</span></header><div id="content" class="content"></div></main></div>
 <script>
@@ -31,4 +99,100 @@ function renderFlow(el){el.innerHTML=`<div class="section-head"><div><p class="e
 async function renderLens(el){if(!selected||!leads.some(s=>s.id===selected))selected=leads[0]?.id;if(!selected){el.textContent='No accessible records.';return}let d=await api('/lens/'+selected);el.innerHTML=`<p class="eyebrow">05 / LENS</p><h1>Student intelligence.</h1><p class="muted">Explainable rules · No external AI model · ${esc(d.model)}</p><div class="workspace"><div class="card"><h3>Accessible students</h3><div class="list">${list()}</div></div><div class="card"><p class="eyebrow">STUDENT BRIEFING</p><h2>${esc(d.summary)}</h2><div class="notice"><strong>Recommended next action</strong><p>${esc(d.action)}</p></div><h3>Source context</h3>${d.sources.map(x=>`<div class="event"><strong>${esc(x.channel)}</strong><p>${esc(x.content)}</p></div>`).join('')||'<p>No recent events.</p>'}</div><div class="card"><h3>Engagement priority</h3><div class="metric accent">${d.score}<small>/100</small></div><div class="bar"><span style="width:${d.score}%"></span></div><p class="muted">Operational priority, not a prediction of enrolment.</p><h3>Signals</h3>${d.signals.map(x=>`<p>${esc(x)}</p>`).join('')}</div></div>`;document.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{selected=Number(b.dataset.id);page('lens')})}
 async function renderPulse(el){let d=await api('/pulse');el.innerHTML=`<p class="eyebrow">07 / PULSE</p><h1>Admissions overview.</h1><p class="muted">Calculated from synthetic records · Current snapshot</p><div class="grid"><div class="card"><p>Total leads</p><div class="metric">${d.total}</div></div><div class="card"><p>Enrolled</p><div class="metric">${d.enrolled}</div></div><div class="card"><p>Enrolment conversion</p><div class="metric">${d.conversion}%</div></div></div><div class="grid" style="margin-top:18px"><div class="card" style="grid-column:span 2"><h3>Admissions funnel</h3>${d.stages.map(x=>`<div style="margin:16px 0"><div class="section-head"><span>${esc(x.name)}</span><strong>${x.count}</strong></div><div class="bar" style="margin-top:8px"><span style="width:${d.total?x.count/d.total*100:0}%"></span></div></div>`).join('')}</div><div class="card"><h3>Active workload</h3>${d.workload.map(x=>`<div class="lead"><span>${esc(x.name)}</span><strong>${x.workload}</strong></div>`).join('')}</div></div>`}
 api('/me').then(x=>{me=x;showApp()}).catch(()=>{});
-</script></body></html>
+</script>
+<script>
+(()=>{
+function leaves(){
+    return [...document.querySelectorAll('body *')]
+        .filter(e=>e.children.length===0);
+}
+
+function findExact(value){
+    return leaves().find(e=>
+        e.textContent.trim().toLowerCase()===value.toLowerCase()
+    );
+}
+
+function polish(){
+    // Pipeline: locate common stage container
+    const newStage=findExact('New');
+    const contacted=findExact('Contacted');
+    const counselling=findExact('Counselling');
+
+    if(newStage && contacted && counselling){
+        let node=newStage.parentElement;
+
+        for(let i=0;i<8 && node;i++,node=node.parentElement){
+            if(
+                node.contains(contacted) &&
+                node.contains(counselling) &&
+                node.children.length>=3
+            ){
+                node.classList.add('thresh-pipeline-polished');
+                break;
+            }
+        }
+    }
+
+    // Security panel
+    const masked=leaves().find(e=>
+        /BOUNDARY\s*\/\s*MASKED/i.test(e.textContent)
+    );
+
+    if(masked){
+        const panel=masked.parentElement;
+
+        if(!panel.querySelector('.thresh-protected-note')){
+            const note=document.createElement('div');
+            note.className='thresh-protected-note';
+            note.innerHTML=
+              '<strong>Protected student context</strong>'+
+              'Contact details are masked in this workspace. '+
+              'Communication events are simulated; no real messages are sent.';
+            panel.appendChild(note);
+        }
+    }
+
+    // Communication gateway
+    const simulation=leaves().find(e=>
+        /Simulate WhatsApp/i.test(e.textContent)
+    );
+
+    if(simulation){
+        const panel=simulation.parentElement;
+
+        if(!panel.querySelector('.thresh-demo-note')){
+            const note=document.createElement('div');
+            note.className='thresh-demo-note';
+            note.textContent=
+              'DEMO MODE · Simulated interactions are recorded centrally. '+
+              'No real communication is sent.';
+            panel.appendChild(note);
+        }
+    }
+
+    // Accessible selected student highlighting
+    document.querySelectorAll(
+        '[aria-selected="true"],[aria-current="true"]'
+    ).forEach(e=>e.style.outline='1px solid #ef7048');
+}
+
+let queued=false;
+
+new MutationObserver(()=>{
+    if(queued) return;
+    queued=true;
+
+    setTimeout(()=>{
+        queued=false;
+        polish();
+    },200);
+}).observe(document.body,{
+    childList:true,
+    subtree:true
+});
+
+polish();
+})();
+</script>
+</body></html>
