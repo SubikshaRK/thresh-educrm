@@ -49,3 +49,12 @@ Stop the server and remove `data/` to regenerate the database and demo vault key
 
 ## Security caveat
 The demo uses a shared device secret and direct client IP. Do not expose it to the internet. Production requires device-bound credentials, a trusted reverse proxy, proper key management and a full threat review. The audit chain detects changes but is not externally anchored and cannot alone prove against full privileged rewriting or tail truncation.
+
+## THRESH v1.0 upgrade
+- Premium interface refresh with Flow, Lens and Pulse.
+- Synthetic lead capture with duplicate checks and least-active-workload allocation (all active counsellors are currently eligible for all supported programmes; no availability or skill matching).
+- Editable stages with timeline and audit events.
+- Lens deterministic engagement score and next-action guidance, no external AI.
+- Pulse role-restricted funnel and workload metrics.
+- Run tests: `python -m pytest -q` (install pytest/httpx separately if needed).
+- Prototype only: no live providers, production device attestation or remote-review deployment configuration.

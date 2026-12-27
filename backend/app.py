@@ -221,3 +221,5 @@ def export(request:Request):
 
 @app.get('/')
 def index(): return FileResponse(ROOT/'frontend'/'index.html')
+
+from backend import upgrade
